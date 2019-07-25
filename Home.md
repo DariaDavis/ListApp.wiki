@@ -1,10 +1,62 @@
-# Loyalty-screens
-Self-registration terminals for Leroy Merlin created with AngularJS.
+# Selfregistration-screen
+Self-registration terminals for Leroy Merlin created with AngularJS 1.7.
 
-### why: 
-### what: 
+**Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms. 
+It also can be an useful guide to AngularJS 1.7.
 
-# Summary 
+**What:** Selfregistration screens were developed for registration of new users and cardholders in Leroy Merlin service. 
+Cardholders are able now to get virtual or plastic card as they wish.
+
+## Summary 
+Note that this project contains some out-of-date features due to old version of AngularJS. However this issue was solved by Babel, so now you can use ES5 or high.
+What we used for development:
+- keyboardSimple - virtual keyboard which allows using only screens
+- jshint - checks if there are any errors
+- Geolocationsuggest - address autosuggest created with API
+- APIPlatform - send sms code to verify customers
+- QRCode - get a qrcode after card generation
+
+## How to run the project
+Install git, nodejs, npm, nginx.
+Install grunt:
+```
+npm install -g grunt
+```
+
+For proper work you also need to clone **loyalty-settings.git**
+```
+https://gitlab.adeo.com/sr-screen/loyalty-settings
+```
+
+### Configuration
+For loyalty-settings folder do
+```
+grunt generateConfig --local=true
+```
+Move file `loyalty-settings/dist/nginx/[environment of development]/loyalty-ru.conf` in `[path to nginx folder]/cong(conf.d for linux)/loyalty-ru.conf`.
+Note that for linux you have to delete `*.conf` files except server directive.
+
+Then generate ssl keys
+```
+sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt
+```
+Note that you can use `git cmd` to run this command for windows
+
+### Run nginx
+```
+nginx start -c conf/loyalty-ru.conf
+```
+
+## How to build a project to prod
+```
+grunt build
+```
+if you have errors as config.nocache, try next:
+1. Look through configuration of `build.config.js` и  `.configrc`. This files need to copy root `build.config.js` to `tmp / config /`
+2. Make sure you configured nginx rigth
+3. `./loyalty-front/tmp/config/config.nocache.js` differs from template `./loyalty-front/src/config/config.nocache.js`
+4. Copy `config.nocache.js` from loyalty-settings/dist/front/'environment of developmen' to `./loyalty-front/tmp/config/config.nocache.js`
+
 
 ## Branches of GIT
 
@@ -21,10 +73,10 @@ Self-registration terminals for Leroy Merlin created with AngularJS.
 | refactoring-* | Dev | Refactoring code |
 
 ### Rules for branch creation
-- bugfix-[номер_в_jira] -  bug fixing, is based on development branch;
-- feature-[номер_в_jira] - new features, is based on development branch;
-- hotfix-[номер_в_jira] - hot fixing, is based on master branch;
-- refactoring-[номер_в_jira] - refactoring of features, is based on development branch;
+- bugfix-[num_в_jira] -  bug fixing, is based on development branch;
+- feature-[num_в_jira] - new features, is based on development branch;
+- hotfix-[num_в_jira] - hot fixing, is based on master branch;
+- refactoring-[num_в_jira] - refactoring of features, is based on development branch;
 
 
-# Maintainers
+## Maintainers
