@@ -50,28 +50,6 @@ if you have errors as config.nocache, try next:
 3. `./loyalty-front/tmp/config/config.nocache.js` differs from template `./loyalty-front/src/config/config.nocache.js`
 4. Copy `config.nocache.js` from loyalty-settings/dist/front/'environment of developmen' to `./loyalty-front/tmp/config/config.nocache.js`
 
-
-## Branches of GIT
-
-### A list of branches
-
-| Branch | Environment | Description                  |
-|:-------------|:-------------|:----------------------------------|
-| master | Stage | The latest build of app |
-| development | Dev | Next release |
-| qa | QA | Test of next release |
-| bugfix-* | Dev | Fixing bug |
-| feature-* | Dev | Development of new feature |
-| hotfix-* | Dev | Fixing hot bugs for master |
-| refactoring-* | Dev | Refactoring code |
-
-### Rules for branch creation
-- bugfix-[num_in_jira] -  bug fixing, is based on development branch;
-- feature-[num_in_jira] - new features, is based on development branch;
-- hotfix-[num_in_jira] - hot fixing, is based on master branch;
-- refactoring-[num_in_jira] - refactoring of features, is based on development branch;
-
-
 ## Maintainers
 **Renat Ilma** renat.ilma@streamline-c.com
 
