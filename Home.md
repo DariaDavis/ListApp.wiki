@@ -38,6 +38,7 @@ Note that you can use `git cmd` to run this command for windows
 ```
 nginx start -c conf/loyalty-ru.conf
 ```
+After that you should be able to open your browser on `https://localhost:37080/loyalty-front/src/#/assistedregistration?numSite=1` to see the application running.
 
 ## How to build a project to prod
 ```
