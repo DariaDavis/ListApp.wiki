@@ -1,4 +1,4 @@
-# how to run the project
+# How to run the project
 Install git, nodejs, npm, nginx.
 Install grunt:
 ```
