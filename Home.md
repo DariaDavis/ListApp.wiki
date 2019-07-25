@@ -2,7 +2,6 @@
 Self-registration terminals for Leroy Merlin created with AngularJS 1.7.
 
 **Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms. 
-It also can be an useful guide to AngularJS 1.7.
 
 **What:** Selfregistration screens were developed for registration of new users and cardholders in Leroy Merlin service. 
 Cardholders are able now to get virtual or plastic card as they wish.
