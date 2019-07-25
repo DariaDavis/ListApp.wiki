@@ -23,18 +23,10 @@ Install grunt:
 npm install -g grunt
 ```
 
-For proper work you also need to clone **loyalty-settings.git**
+For proper work you also need to clone **loyalty-settings.git**, then follow its instructions in README.md
 ```
 https://gitlab.adeo.com/sr-screen/loyalty-settings
 ```
-
-### Configuration
-For loyalty-settings folder do
-```
-grunt generateConfig --local=true
-```
-Move file `loyalty-settings/dist/nginx/[environment of development]/loyalty-ru.conf` in `[path to nginx folder]/cong(conf.d for linux)/loyalty-ru.conf`.
-Note that for linux you have to delete `*.conf` files except server directive.
 
 Then generate ssl keys
 ```
