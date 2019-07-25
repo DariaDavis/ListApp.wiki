@@ -1,4 +1,4 @@
-# Selfregistration-screen
+# sr-screen loyalty-front
 Self-registration terminals for Leroy Merlin created with AngularJS 1.7.
 
 **Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms. 
@@ -16,7 +16,7 @@ What we used for development:
 - APIPlatform - send sms code to verify customers
 - QRCode - get a qrcode after card generation
 
-## How to run the project
+## Getting started
 Install git, nodejs, npm, nginx.
 Install grunt:
 ```
@@ -72,3 +72,10 @@ if you have errors as config.nocache, try next:
 
 
 ## Maintainers
+**Renat Ilma** 
+
+**kto-to ezhe**
+
+**Daria Riabova**
+
+**Kamil Gainullin**
