@@ -8,7 +8,29 @@ This app facilitates access to service cards of Leroy Merlin and provides custom
 
 ## Summary 
 
-This application support browsers (?). To support all of this types we use [Autoprefixer ](https://github.com/postcss/autoprefixer) and [Babel](https://babeljs.io/setup#installation).
+This application support:
+
+**Mobile browsers**
+
+| Browser | Version |
+|:-------------|:-------------|
+| Chrome(Android)| 74 and above |
+| Opera Mini(IOS) | 15 and above |
+| IE Mobile| 11 and above |
+| Samsung Internet | 8 and above |
+
+**Desktop browsers**
+
+| Browser| Version|
+|:-------------|:-------------|
+| Chrome| 60 and above|
+| Firefox | 60 and above|
+| Internet Explorer| 11 and above|
+| Edge | 16 and above|
+| Safari| 10 and above|
+| Opera| 55 and above|
+
+To support all of this types we use [Autoprefixer ](https://github.com/postcss/autoprefixer) and [Babel](https://babeljs.io/setup#installation).
 
 **picture**
 
