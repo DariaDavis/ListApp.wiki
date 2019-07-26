@@ -8,7 +8,7 @@ This app facilitates access to service cards of Leroy Merlin and provides custom
 
 ## Summary 
 
-This application support browsers (?) and 
+This application support browsers (?). To support all of this types we use [Autoprefixer ](https://github.com/postcss/autoprefixer) and [Babel](https://babeljs.io/setup#installation).
 
 **picture**
 
@@ -19,11 +19,7 @@ This application support browsers (?) and
 ### Features:
 - GeolocationSuggest - address autosuggest created with API.
 - APIPlatform - send sms code to verify customers.
-- Dropdown calendar - split one input into three for day, month, year
-
-### Dependencies:
-- [Autoprefixer ](https://github.com/postcss/autoprefixer) 
-- 
+- Dropdown calendar - split one input into three for day, month, year to fill birthday field.
 
 
 ## Getting started
@@ -35,8 +31,7 @@ npm start
 ```
 To start app locally ask ".env.development.local" file from one of maintainers. This file will contain url and api key.
 
-Runs the app in the development mode.<br>
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Runs the app in the development mode. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
 The page will reload if you make edits. You will also see any lint errors in the console.
 
