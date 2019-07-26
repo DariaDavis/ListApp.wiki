@@ -10,6 +10,7 @@ Customers are able now to get virtual or plastic card as they wish. Cardholder a
 This project intendent to be used only in terminal with specific browser Chrome 70 with defined resolution 1920x1080. Note that this project uses some out-of-date JS due to old version of AngularJS. However, this issue was solved by Babel, so now you can use ES5 or high.
 
 Here you can see email page of app:
+
 **picture**
 
 
