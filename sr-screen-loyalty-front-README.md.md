@@ -14,6 +14,7 @@ What we used for development:
 - GeolocationSuggest - address autosuggest created with API.
 - APIPlatform - send sms code to verify customers.
 - QRCode - get a qrcode after card generation.
+- Reset password - reset password of customers.
 
 ## Getting started
 Install git, nodejs, npm, nginx.
