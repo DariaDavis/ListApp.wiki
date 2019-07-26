@@ -63,7 +63,7 @@ If you have such type of error as `Error: [$injector:nomod] Module 'config' is n
 ## Contributing
 If you'd like to contribute to this project, please use this [guide](https://github.com/mgechev/angularjs-style-guide) of AngularJS.
 
-For the contribution and workflow guide, see [CONTRIBUTING.md](https://github.com/DariaDavis/ListApp/wiki/CONTRIBUTING.md)
+For the contribution and workflow guide, see [CONTRIBUTING.md](https://github.com/DariaDavis/ListApp/wiki/CONTRIBUTING.md).
 
 ## Code of Conduct
 
