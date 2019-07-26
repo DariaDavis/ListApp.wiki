@@ -1,5 +1,5 @@
 # sr-screen loyalty-front
-Self-registration terminals for Leroy Merlin created with AngularJS 1.7. This app facilitates access to service cards of Leroy Merlin and provides customers with all features of their loyalty program. 
+Self-registration terminals for Leroy Merlin created with AngularJS 1.7. This app facilitates access to service cards of Leroy Merlin and provides customers with all features of the loyalty program. 
 
 **Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms. This application gives an opportunity to join Leroy Merlin loyalty program to customers by themselves. 
 
@@ -43,11 +43,16 @@ Use this command to start building
 ```
 grunt build
 ```
-If you have such type of error as `Error: [$injector:nomod] Module 'config' is not available!`, try next:
+If you have such type of error as `Error: [$injector:nomod] Module 'config' is not available! You either misspelled the module name or forgot to load it. If registering a module ensure that you specify the dependencies as the second argument`, try next:
 1. Look through configuration of `build.config.js` и  `.configrc`. This files are used to copy root `build.config.js` to `tmp / config /`.
 2. Make sure you configured nginx right.
 3. `./loyalty-front/tmp/config/config.nocache.js` differs from template `./loyalty-front/src/config/config.nocache.js`
 4. Copy `config.nocache.js` from `loyalty-settings/dist/front/'environment of developmen'` to `./loyalty-front/tmp/config/config.nocache.js`.
+
+## Contributing
+If you'd like to contribute to this project, please use this [guide](https://github.com/mgechev/angularjs-style-guide) of AngularJS.
+
+For the contribution and workflow guide, see [CONTRIBUTING.md](https://github.com/DariaDavis/ListApp/wiki/CONTRIBUTING.md)
 
 ## Maintainers
 **Renat Ilma** renat.ilma@streamline-c.com
