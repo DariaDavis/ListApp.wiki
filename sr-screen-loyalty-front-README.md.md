@@ -64,6 +64,10 @@ If you'd like to contribute to this project, please use this [guide](https://git
 
 For the contribution and workflow guide, see [CONTRIBUTING.md](https://github.com/DariaDavis/ListApp/wiki/CONTRIBUTING.md)
 
+## Code of Conduct
+
+We adhere to the [Code of Conduct](https://github.com/DariaDavis/ListApp/wiki/CODE_OF_CONDUCT.md).
+
 ## Maintainers
 **Renat Ilma** renat.ilma@streamline-c.com
 
