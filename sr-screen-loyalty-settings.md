@@ -1,8 +1,5 @@
 # sr-screen loyalty-settings
-Settings for self-registration terminals. 
-```
-https://gitlab.adeo.com/sr-screen/loyalty-front
-```
+Settings for self-registration terminals. You can find this project [here](https://gitlab.adeo.com/sr-screen/loyalty-front).
 
 ## Configuration
 For loyalty-settings folder do
