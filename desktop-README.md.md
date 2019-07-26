@@ -15,6 +15,8 @@ This application support browsers (?). To support all of this types we use [Auto
 
 ## Concepts 
 
+We use `prerender` for SEO. Tt's also used to improve page load time.
+
 ### Features:
 - GeolocationSuggest - address autosuggest created with API.
 - APIPlatform - send sms code to verify customers.
