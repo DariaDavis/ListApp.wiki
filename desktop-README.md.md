@@ -8,9 +8,11 @@ This app facilitates access to service cards of Leroy Merlin and provides custom
 
 ## Summary 
 
-This application support any browsers (?) and 
+This application support browsers (?) and 
 
 **picture**
+
+[ывы](https://github.com/airbnb/javascript)
 
 ## Concepts 
 
@@ -20,7 +22,8 @@ This application support any browsers (?) and
 - Dropdown calendar - split one input into three for day, month, year
 
 ### Dependencies:
-- подсказки
+- [Autoprefixer ](https://github.com/postcss/autoprefixer) 
+- 
 
 
 ## Getting started
@@ -30,6 +33,7 @@ In the project directory, you can run:
 ```
 npm start
 ```
+To start app locally ask ".env.development.local" file from one of maintainers. This file will contain url and api key.
 
 Runs the app in the development mode.<br>
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
