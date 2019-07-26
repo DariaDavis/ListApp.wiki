@@ -12,7 +12,6 @@ This application support browsers (?). To support all of this types we use [Auto
 
 **picture**
 
-[ывы](https://github.com/airbnb/javascript)
 
 ## Concepts 
 
