@@ -1,38 +1,48 @@
 # sr-screen loyalty-front
 Self-registration terminals for Leroy Merlin created with AngularJS 1.7. This app facilitates access to service cards of Leroy Merlin and provides customers with all features of the loyalty program. 
 
-**Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms. This application gives an opportunity to join Leroy Merlin loyalty program to customers by themselves. 
+**Why:** In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or card number validation. This application gives an opportunity to join Leroy Merlin loyalty program to customers by themselves. 
 
-**What:** Self-registration screens were developed for registration of new users and cardholders in Leroy Merlin service. 
-Cardholders are able now to get virtual or plastic card as they wish.
+**What:** Self-registration screens were developed for registration of new users in Leroy Merlin service. 
+Customers are able now to get virtual or plastic card as they wish. Cardholder are able to change their personal information.
 
 ## Summary 
-Note that this project contains some out-of-date features due to old version of AngularJS. However this issue was solved by Babel, so now you can use ES5 or high.
-What we used for development:
-- keyboardSimple - virtual keyboard which allows using only screens.
-- jshint - checks if there are any errors.
+This project intendent to be used only in terminal with specific browser Chrome / with defined resolution. Note that this project uses some out-of-date JS due to old version of AngularJS. However, this issue was solved by Babel, so now you can use ES5 or high.
+
+**picture**
+
+
+## Concepts 
+
+
+### Features:
 - GeolocationSuggest - address autosuggest created with API.
 - APIPlatform - send sms code to verify customers.
 - QRCode - get a qrcode after card generation.
 - Reset password - reset password of customers.
 
+### Dependencies:
+- keyboardSimple - on-screen virtual keyboard.
+- jshint - checks if there are any errors.
+
+
 ## Getting started
 Install git, nodejs, npm, nginx.
 
-Then install grunt:
+Then **install grunt**:
 ```
 npm install -g grunt
 ```
 
 For proper work you also need to clone [**loyalty-settings.git**](https://gitlab.adeo.com/sr-screen/loyalty-settings), then follow its instructions in README.md.
 
-Then generate ssl keys.
+Then **generate ssl keys**:
 ```
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt
 ```
 Note that you can use `git cmd` to run this command for windows.
 
-### Run nginx
+**Run nginx**:
 ```
 nginx start -c conf/loyalty-ru.conf
 ```
