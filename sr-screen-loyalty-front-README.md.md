@@ -7,13 +7,13 @@ Self-registration terminals for Leroy Merlin created with AngularJS 1.7. This ap
 Customers are able now to get virtual or plastic card as they wish. Cardholder are able to change their personal information.
 
 ## Summary 
-This project intendent to be used only in terminal with specific browser Chrome / with defined resolution. Note that this project uses some out-of-date JS due to old version of AngularJS. However, this issue was solved by Babel, so now you can use ES5 or high.
+This project intendent to be used only in terminal with specific browser Chrome 70 with defined resolution 1920x1080. Note that this project uses some out-of-date JS due to old version of AngularJS. However, this issue was solved by Babel, so now you can use ES5 or high.
 
+Here you can see email page of app:
 **picture**
 
 
 ## Concepts 
-
 
 ### Features:
 - GeolocationSuggest - address autosuggest created with API.
@@ -29,14 +29,14 @@ This project intendent to be used only in terminal with specific browser Chrome 
 ## Getting started
 Install git, nodejs, npm, nginx.
 
-Then **install grunt**:
+**Install grunt**:
 ```
 npm install -g grunt
 ```
 
 For proper work you also need to clone [**loyalty-settings.git**](https://gitlab.adeo.com/sr-screen/loyalty-settings), then follow its instructions in README.md.
 
-Then **generate ssl keys**:
+**Generate ssl keys**:
 ```
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/nginx.key -out /etc/nginx/ssl/nginx.crt
 ```
