@@ -17,13 +17,12 @@ Or create a branch and send a Pull Request to the `master` branch of this reposi
 
 | Branch | Environment | Description                  |
 |:-------------|:-------------|:----------------------------------|
-| master | Stage | The latest build of app |
-| development | Dev | Next release |
-| qa | QA | Test of next release |
-| bugfix-* | Dev | Fixing bug |
-| feature-* | Dev | Development of new feature |
-| hotfix-* | Dev | Fixing hot bugs for master |
-| refactoring-* | Dev | Refactoring code |
+| master | Preprod/Prod| The latest build of app |
+| development | Test| Next release |
+| bugfix-* | Test| Fixing bug |
+| feature-* | Test| Development of new feature |
+| hotfix-* | Test| Fixing hot bugs for master |
+| refactoring-* | Test| Refactoring code |
 
 ### Rules for branch creation
 - bugfix-[num_in_jira] -  bug fixing, is based on development branch;
