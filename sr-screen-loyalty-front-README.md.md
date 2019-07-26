@@ -48,27 +48,6 @@ If you have such type of error as `Error: [$injector:nomod] Module 'config' is n
 3. `./loyalty-front/tmp/config/config.nocache.js` differs from template `./loyalty-front/src/config/config.nocache.js`
 4. Copy `config.nocache.js` from `loyalty-settings/dist/front/'environment of developmen'` to `./loyalty-front/tmp/config/config.nocache.js`.
 
-
-## Branches of GIT
-
-### A list of branches
-
-| Branch | Environment | Description                  |
-|:-------------|:-------------|:----------------------------------|
-| master | Preprod/Prod| The latest build of app |
-| development | Test| Next release |
-| bugfix-* | Test| Fixing bug |
-| feature-* | Test| Development of new feature |
-| hotfix-* | Test| Fixing hot bugs for master |
-| refactoring-* | Test| Refactoring code |
-
-### Rules for branch creation
-- bugfix-[num_in_jira] -  bug fixing, is based on development branch;
-- feature-[num_in_jira] - new features, is based on development branch;
-- hotfix-[num_in_jira] - hot fixing, is based on master branch;
-- refactoring-[num_in_jira] - refactoring of features, is based on development branch;
-
-
 ## Maintainers
 **Renat Ilma** renat.ilma@streamline-c.com
 
