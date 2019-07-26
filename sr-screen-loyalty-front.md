@@ -1,7 +1,7 @@
 # sr-screen loyalty-front
-Self-registration terminals for Leroy Merlin created with AngularJS 1.7.
+Self-registration terminals for Leroy Merlin created with AngularJS 1.7. This app facilitates access to service cards of Leroy Merlin and provides customers with all features of their loyalty program. 
 
-**Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms.
+**Why:** Clear, convenient, fast. In this project you can find plenty of cool features: virtual keyboard, geolocation suggest or usable forms. This application gives an opportunity to join Leroy Merlin loyalty program to customers by themselves. 
 
 **What:** Self-registration screens were developed for registration of new users and cardholders in Leroy Merlin service. 
 Cardholders are able now to get virtual or plastic card as they wish.
