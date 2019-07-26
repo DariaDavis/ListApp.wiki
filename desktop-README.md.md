@@ -2,11 +2,26 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app). 
 This app facilitates access to service cards of Leroy Merlin and provides customers with all features of their loyalty program. 
 
-**Why:** 
+**Why:** This web application provides customers with easy access to loyalty program of Leroy Merlin. 
 
-**What:** 
+**What:** Desktop application were developed for customers of Leroy Merlin who wants to activate their plastic card or get new virtual card.  
 
 ## Summary 
+
+This application support any browsers (?) and 
+
+**picture**
+
+## Concepts 
+
+### Features:
+- GeolocationSuggest - address autosuggest created with API.
+- APIPlatform - send sms code to verify customers.
+- Dropdown calendar - split one input into three for day, month, year
+
+### Dependencies:
+- подсказки
+
 
 ## Getting started
 
@@ -25,8 +40,7 @@ The page will reload if you make edits. You will also see any lint errors in the
 npm test
 ```
 
-Launches the test runner in the interactive watch mode.<br>
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in the interactive watch mode.
 
 ```
 npm run build
@@ -35,3 +49,15 @@ npm run build
 Builds the app for production to the `build` folder. It correctly bundles React in production mode and optimizes the build for the best performance. Your app is ready to be deployed.
 
 
+## Contributing
+
+For the contribution and workflow guide, see [CONTRIBUTING.md](https://github.com/DariaDavis/ListApp/wiki/CONTRIBUTING.md).
+
+## Code of Conduct
+
+We adhere to the [Code of Conduct](https://github.com/DariaDavis/ListApp/wiki/CODE_OF_CONDUCT.md).
+
+## Maintainers
+**Fedor Sabeshkin** fedor.sabeshkin@streamline-c.com
+
+**Renat Ilma** renat.ilma@streamline-c.com
