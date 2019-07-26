@@ -43,7 +43,7 @@ Use this command to start building
 grunt build
 ```
 If you have such type of error as `Error: [$injector:nomod] Module 'config' is not available!`, try next:
-1. Look through configuration of `build.config.js` и  `.configrc`. This files need to copy root `build.config.js` to `tmp / config /`.
+1. Look through configuration of `build.config.js` и  `.configrc`. This files are used to copy root `build.config.js` to `tmp / config /`.
 2. Make sure you configured nginx right.
 3. `./loyalty-front/tmp/config/config.nocache.js` differs from template `./loyalty-front/src/config/config.nocache.js`
 4. Copy `config.nocache.js` from `loyalty-settings/dist/front/'environment of developmen'` to `./loyalty-front/tmp/config/config.nocache.js`.
