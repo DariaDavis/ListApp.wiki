@@ -4,13 +4,11 @@ If you'd like to contribute to this project, please use this [guide](https://git
 
 ## Where to ask Questions?
 
-Questions can be asked in form of issues in **sr-screen loyalty-front** repository:
-[Github project issues url]
+Questions can be asked in form of issues in  [**sr-screen loyalty-front**](https://gitlab.adeo.com/sr-screen/loyalty-front) repository.
 
 ## How to add a project to the list?
 
-Open an issue in **sr-screen loyalty-front** Github repository:
-[Github project issues url]
+Open an issue in [**sr-screen loyalty-front**](https://gitlab.adeo.com/sr-screen/loyalty-front) Gitlab repository.
 
 Or create a branch and send a Pull Request to the `master` branch of this repository.
 
