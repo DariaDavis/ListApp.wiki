@@ -1,5 +1,7 @@
 # Contribution
 
+If you'd like to contribute to this project, please use this [guide](https://github.com/mgechev/angularjs-style-guide) of AngularJS.
+
 ## Where to ask Questions?
 
 Questions can be asked in form of issues in **sr-screen loyalty-front** repository:
