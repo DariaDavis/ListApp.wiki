@@ -2,6 +2,9 @@
 Settings for self-registration terminals. You can find this project [here](https://gitlab.adeo.com/sr-screen/loyalty-front).
 
 ## Configuration
+
+Install all dependencies using `npm install` command.
+
 For loyalty-settings folder do
 ```
 grunt generateConfig --local=true
