@@ -1,4 +1,4 @@
-# Loyalty desktop
+# streamDesktop
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app). 
 This app facilitates access to service cards of Leroy Merlin and provides customers with all features of their loyalty program. 
 
