@@ -35,7 +35,28 @@ Install git, nodejs, npm, nginx.
 npm install -g grunt
 ```
 
+Log in [here](https://gitlab.adeo.com/users/sign_in). Go to settings and find ssh keys field. Create ssh keys and then follow [this instruction](https://git-scm.com/book/ru/v1/Git-%D0%BD%D0%B0-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B5-%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BE%D0%B3%D0%BE-SSH-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0) to add new key to the list. 
+
+**Cloning**
+
+Clone this project and setting project using newx command:
+
+```
+git clone ssh://git@gitlab.adeo.com:2222/loyalty-ru/loyalty-front.git
+
+git clone ssh://git@gitlab.adeo.com:2222/loyalty-ru/loyalty-settings.git
+```
+
+**Installing dependencies**
+
+Install all dependencies using `npm install` command.
+
+`Note` that iff you can't install `angular-utils` package, you can download it [here](https://gitlab.adeo.com/angular/angular-utils ) and change line 17 of `package.json`: replace `"angular-utils": "git+https://gitlab.adeo.com/angular/angular-utils.git#v2.3.1"` with  `"angular-utils": “path to angular-utils”`
+
+Don't forget to use `npm install` command for loyalty-settings.
+
 For proper work you also need to clone [**loyalty-settings.git**](https://gitlab.adeo.com/sr-screen/loyalty-settings), then follow its instructions in README.md.
+
 
 **Generate ssl keys**:
 ```
